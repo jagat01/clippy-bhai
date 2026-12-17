@@ -1,0 +1,9 @@
+target/
+*.iml
+.idea/
+.vscode/
+*.log
+
+# Local config with real API keys - never commit
+/application.properties
+.env
